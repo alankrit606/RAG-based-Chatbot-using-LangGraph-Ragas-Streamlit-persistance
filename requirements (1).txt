@@ -1,0 +1,19 @@
+# --- Core app ---
+streamlit
+python-dotenv
+requests
+
+# --- LangChain / LangGraph ---
+langgraph
+langgraph-checkpoint-sqlite
+langchain-core
+langchain-openai
+langchain-community
+langchain-text-splitters
+
+# --- Tools used by the chatbot ---
+duckduckgo-search      # needed by langchain_community's DuckDuckGoSearchRun
+
+# --- RAG (vector store + document loaders) ---
+faiss-cpu               # vector index for rag_search
+pypdf                    # needed by PyPDFLoader for reading PDF files
